@@ -39,8 +39,9 @@ The given assembly was completed.
 
 IMAGE:
 
-<img width="1600" height="899" alt="WhatsApp Image 2026-12-10 at 4 06 22 PM" src="https://github.com/user-attachments/assets/20bafb07-4e46-4fd3-8dc6-8207c9e18c15" />
+<img width="1600" height="874" alt="WhatsApp Image 2026-12-19 at 3 43 48 PM" src="https://github.com/user-attachments/assets/d49ef2c4-e7ce-451d-bdcb-044ff7524530" />
+
 
 FILE:
 
-https://drive.google.com/file/d/1PI_Zn98ZJtglc7s_Nv74FxVhcgQ3WyMD/view?usp=drive_link
+https://drive.google.com/file/d/1yE5m8uvk4xvTY5jGpvRWlIJtYuvPagke/view?usp=drivesdk
